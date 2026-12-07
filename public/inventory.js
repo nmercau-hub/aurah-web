@@ -1,16 +1,11 @@
 const physicalInventory = {
-  "9am-dive": 1,
-  "9pm": 1,
   "armaf-odyssey-mandarin-sky": 2,
-  "club-de-nuit-sillage": 0,
   "maison-alhambra-salvo-elixir": 2,
-  "hawas-ice": 0,
-  "hawas-tropical": 1,
   "hawas-kobra": 1,
-  "aquatica": 2,
-  "lattafa-khamrah": 0,
-  "rasasi-hawas-malibu": 0
+  "9am-dive": 1,
+  "aquatica": 1
 };
+// Actualizado el 07/12/2026: stock que queda de la 1ª compra. El pedido 9 figura como "Próximo ingreso".
 for (const product of catalog) {
   if (!Object.hasOwn(physicalInventory, product.id)) continue;
   const quantity = physicalInventory[product.id];

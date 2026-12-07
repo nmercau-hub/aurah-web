@@ -4,7 +4,7 @@ try { shippingPreference=JSON.parse(sessionStorage.getItem('aurah-shipping-prefe
 function saveShippingPreference() {
   try { sessionStorage.setItem('aurah-shipping-preference', JSON.stringify(shippingPreference)); } catch {}
 }
-const shippingCarriers=['Correo Argentino','Andreani','Vía Cargo'];
+const shippingCarriers=['Andreani','Correo Argentino'];
 function shippingSummary(){return shippingPreference?`Preferencia de envío (cotización a confirmar): ${shippingPreference.carrier}. Origen: Río Cuarto, CP 5800. Destino: CP ${shippingPreference.postcode}. Modalidad preferida: ${shippingPreference.mode}, sujeta a cobertura. Costo y plazo a confirmar antes del pago.`:''}
 function customSourcingMessage(data){return ['¡Hola AURAH! Quisiera consultar si pueden conseguirme este perfume:',`Marca: ${data.brand}`,`Perfume: ${data.name}`,`Versión o concentración: ${data.version||'A confirmar'}`,`Tamaño deseado: ${data.size||'A consultar'}`,`Nombre: ${data.customer}`,`Localidad: ${data.city||'A completar'}`,'Me gustaría conocer el precio, la disponibilidad y el plazo estimado de entrega. Entiendo que esta consulta no confirma una compra ni una reserva.',shippingSummary()].filter(Boolean).join('\n')}
 $('sourcingForm')?.addEventListener('submit',event=>{event.preventDefault();if(!event.currentTarget.reportValidity())return;const data={brand:$('sourceBrand').value.trim(),name:$('sourceName').value.trim(),version:$('sourceVersion').value.trim(),size:$('sourceSize').value.trim(),customer:$('sourceCustomer').value.trim(),city:$('sourceCity').value.trim()};if(!data.brand||!data.name||!data.customer)return;aurahWhatsApp.choose(customSourcingMessage(data))});
