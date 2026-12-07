@@ -16,5 +16,5 @@ ADMIN_EMAIL = "aurahnotasdeldesierto@gmail.com"
 [[d1_databases]]
 binding = "DB"
 database_name = "aurah-reservas"
-database_id = "COMPLETAR_AL_CREAR_LA_BASE_EN_CLOUDFLARE"
+database_id = "b6ac9ba8-ecfe-4483-a78e-af4ff1ad64da"
 migrations_dir = "migrations"
