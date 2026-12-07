@@ -1,0 +1,20 @@
+# AURAH — Notas del Desierto · configuración de Cloudflare Workers
+name = "aurah-web"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "none"
+
+[vars]
+# Única cuenta que puede entrar al panel /gestion-aurah/ (protegido con Cloudflare Access)
+ADMIN_EMAIL = "aurahnotasdeldesierto@gmail.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aurah-reservas"
+database_id = "COMPLETAR_AL_CREAR_LA_BASE_EN_CLOUDFLARE"
+migrations_dir = "migrations"
