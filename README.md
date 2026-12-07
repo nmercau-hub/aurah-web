@@ -10,7 +10,7 @@ Sitio de aurahnotasdeldesierto.com.ar, migrado desde el hosting de ChatGPT (vers
 
 ## Cambios respecto de la versión de ChatGPT
 - Los archivos se sirven como estáticos de Cloudflare en lugar de ir embebidos en el servidor.
-- El panel `/gestion-aurah/` ya no usa el ingreso con ChatGPT: lo protege Cloudflare Access y solo abre para `ADMIN_EMAIL`.
+- El panel `/gestion-aurah/` ya no usa el ingreso con ChatGPT: lo protege Cloudflare Access: el Worker verifica el token firmado de Access y solo abre para `ADMIN_EMAIL`. Sin `ACCESS_TEAM_DOMAIN` y `ACCESS_AUD` configurados, queda cerrado.
 - No se modificó ningún texto, precio ni ficha del sitio.
 
 ## Puesta en marcha (una sola vez)

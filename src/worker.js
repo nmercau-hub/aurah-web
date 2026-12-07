@@ -114,6 +114,29 @@ async function panel(db, saved) {
     <tbody>${stock}</tbody></table></div>`);
 }
 
+
+// Verifica el token firmado de Cloudflare Access (no alcanza con leer un encabezado, que se puede falsificar).
+// Mientras ACCESS_TEAM_DOMAIN y ACCESS_AUD no estén configurados, el panel queda cerrado para todos.
+const b64url = s => Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/').padEnd(Math.ceil(s.length/4)*4,'=')), c => c.charCodeAt(0));
+async function accessEmail(request, env) {
+  const team = env.ACCESS_TEAM_DOMAIN, aud = env.ACCESS_AUD;
+  const token = request.headers.get('cf-access-jwt-assertion');
+  if (!team || !aud || !token) return null;
+  try {
+    const [h, p, sig] = token.split('.');
+    const header = JSON.parse(new TextDecoder().decode(b64url(h)));
+    const payload = JSON.parse(new TextDecoder().decode(b64url(p)));
+    const auds = Array.isArray(payload.aud) ? payload.aud : [payload.aud];
+    if (header.alg !== 'RS256' || !auds.includes(aud) || payload.iss !== 'https://' + team || payload.exp * 1000 < Date.now()) return null;
+    const {keys} = await (await fetch('https://' + team + '/cdn-cgi/access/certs')).json();
+    const jwk = keys.find(k => k.kid === header.kid);
+    if (!jwk) return null;
+    const key = await crypto.subtle.importKey('jwk', jwk, {name:'RSASSA-PKCS1-v1_5', hash:'SHA-256'}, false, ['verify']);
+    const ok = await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64url(sig), new TextEncoder().encode(h + '.' + p));
+    return ok && payload.email ? String(payload.email).toLowerCase() : null;
+  } catch { return null; }
+}
+
 export default { async fetch(request, env) {
   const url = new URL(request.url);
   const {pathname} = url;
@@ -121,10 +144,8 @@ export default { async fetch(request, env) {
   if (post && request.headers.get('Origin') !== url.origin) return new Response('Forbidden',{status:403});
   try {
     if (pathname === '/gestion-aurah/') {
-      const adminEmail = String(env.ADMIN_EMAIL ?? '').toLowerCase();
-      const userEmail = request.headers.get('cf-access-authenticated-user-email')?.toLowerCase();
-      // El panel queda protegido con Cloudflare Access; sin Access configurado no se abre.
-      if (!adminEmail || userEmail !== adminEmail) {
+      const userEmail = await accessEmail(request, env);
+      if (!userEmail || userEmail !== String(env.ADMIN_EMAIL ?? '').toLowerCase()) {
         return page('Acceso restringido','<p>Este panel es para la cuenta administradora de AURAH.</p>',403);
       }
       if (post) {

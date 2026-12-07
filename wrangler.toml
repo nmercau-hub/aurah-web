@@ -12,6 +12,9 @@ not_found_handling = "none"
 [vars]
 # Única cuenta que puede entrar al panel /gestion-aurah/ (protegido con Cloudflare Access)
 ADMIN_EMAIL = "aurahnotasdeldesierto@gmail.com"
+# Completar al configurar Cloudflare Access (Zero Trust). Sin estos dos valores el panel queda cerrado.
+ACCESS_TEAM_DOMAIN = ""
+ACCESS_AUD = ""
 
 [[d1_databases]]
 binding = "DB"
