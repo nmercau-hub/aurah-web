@@ -3,9 +3,19 @@ const physicalInventory = {
   "maison-alhambra-salvo-elixir": 2,
   "hawas-kobra": 1,
   "9am-dive": 1,
-  "aquatica": 1
+  "aquatica": 1,
+  // Pedido mayorista del 08/12/2026 (1 unidad de cada uno)
+  "yara": 1,
+  "lattafa-yara-candy": 1,
+  "lattafa-fakhar-rose": 1,
+  "lattafa-mayar-natural": 1,
+  "armaf-club-de-nuit-woman": 1,
+  "bharara-king": 1,
+  "maison-alhambra-la-vita-bella": 1,
+  "yeah": 1,
+  "hawas-for-him": 1
 };
-// Actualizado el 07/12/2026: stock que queda de la 1ª compra. El pedido 9 figura como "Próximo ingreso".
+// Actualizado el 08/12/2026: stock que queda de la 1ª compra + pedido mayorista del 08/12. El pedido 9 figura como "Próximo ingreso".
 for (const product of catalog) {
   if (!Object.hasOwn(physicalInventory, product.id)) continue;
   const quantity = physicalInventory[product.id];
