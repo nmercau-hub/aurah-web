@@ -11,7 +11,7 @@ const physicalInventory = {
   "lattafa-mayar-natural": 1,
   "armaf-club-de-nuit-woman": 1,
   "bharara-king": 1,
-  "maison-alhambra-la-vita-bella": 1,
+  "maison-alhambra-la-vivacite-intensa": 1,
   "yeah": 1,
   "hawas-for-him": 1
 };
