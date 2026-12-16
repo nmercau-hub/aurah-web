@@ -6,7 +6,7 @@ const physicalInventory = {
   // Pedido mayorista del 08/12/2026 (1 unidad de cada uno)
   "yara": 1,
   "lattafa-fakhar-rose": 1,
-  "lattafa-mayar-natural": 1,
+  "lattafa-mayar": 1, // 16/12/2026: es el Mayar clásico (rosa), no el Natural Intense
   "armaf-club-de-nuit-woman": 1,
   "bharara-king": 1,
   "maison-alhambra-la-vivacite-intensa": 1,
