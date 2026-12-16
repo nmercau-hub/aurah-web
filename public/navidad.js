@@ -5,8 +5,8 @@ const aurahChristmasPromo = (() => {
   const end = Date.parse('2026-12-24T00:00:00-03:00');
   const discount = 0.15;
   const label = 'Navidad −15%';
-  // Precios fijos de Navidad que reemplazan al 15% (16/12/2026: Bharara King a $125.000).
-  const fixedPrices = { 'bharara-king': 125000 };
+  // Precios fijos de Navidad que reemplazan al 15% (16/12/2026: Bharara King a $115.000).
+  const fixedPrices = { 'bharara-king': 115000 };
   const now = Date.now();
   const active = now >= start && now < end;
   const products = [];
