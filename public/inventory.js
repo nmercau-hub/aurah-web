@@ -1,7 +1,7 @@
 const physicalInventory = {
-  "armaf-odyssey-mandarin-sky": 4, // 2 que había + 2 del pedido 9
+  "armaf-odyssey-mandarin-sky": 2, // 18/12: se vendieron los 2 en promo; quedan los 2 del pedido 9
   "maison-alhambra-salvo-elixir": 2,
-  "hawas-kobra": 2, // 1 que había + 1 del pedido 9
+  "hawas-kobra": 1, // 18/12: se vendió el que estaba en promo; queda el del pedido 9
   "9am-dive": 1,
   // Pedido mayorista del 08/12/2026 (1 unidad de cada uno)
   "yara": 1,
@@ -38,7 +38,7 @@ const physicalInventory = {
   "arabiyat-prestige-revolt-uncaged": 1
 };
 // Perfumes del pedido 9: disponibles a precio común, sin la promo de Navidad (ver navidad.js).
-const aurahNoChristmasPromo = new Set(["lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
+const aurahNoChristmasPromo = new Set(["armaf-odyssey-mandarin-sky","hawas-kobra","lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
 // Actualizado el 18/12/2026: llegó el pedido 9 (pasa de "Próximo ingreso" a "Disponible"). 16/12/2026: Yara Candy, Hawas Tropical y Aquatica vendidos: pasan a "Por encargo" (A pedido). Antes (08/12/2026): stock que queda de la 1ª compra + pedido mayorista del 08/12. El pedido 9 figura como "Próximo ingreso".
 for (const product of catalog) {
   if (!Object.hasOwn(physicalInventory, product.id)) continue;
