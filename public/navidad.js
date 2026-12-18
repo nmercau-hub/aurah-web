@@ -13,6 +13,7 @@ const aurahChristmasPromo = (() => {
   if (active) {
     for (const product of catalog) {
       if (!(product.stockQuantity > 0) || product.arrival !== 'Disponible') continue;
+      if (typeof aurahNoChristmasPromo !== 'undefined' && aurahNoChristmasPromo.has(product.id)) continue; // pedido 9: precio común
       if (typeof product.price !== 'number' || !(product.price > 0)) continue;
       product.regularPrice = product.price;
       // Redondeo hacia abajo a $100: el descuento nunca es menor al 15%.
@@ -31,7 +32,7 @@ const aurahChristmasPromo = (() => {
       const bar = document.createElement('a');
       bar.id = 'aurahXmasBar';
       bar.href = '/explorar/?estado=disponible#coleccion';
-      bar.textContent = 'Navidad AURAH · Hasta 15% OFF en todos los perfumes en stock · Hasta el 23/12 o agotar stock';
+      bar.textContent = 'Navidad AURAH · Hasta 15% OFF en perfumes seleccionados en stock · Hasta el 23/12 o agotar stock';
       bar.style.cssText = 'display:block;padding:10px 16px;background:#d5bd90;color:#121310;text-align:center;font:600 .9rem/1.35 Arial,sans-serif;text-decoration:none;letter-spacing:.02em;position:relative;z-index:50';
       document.body.prepend(bar);
     };

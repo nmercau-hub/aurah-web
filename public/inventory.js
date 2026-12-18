@@ -1,7 +1,7 @@
 const physicalInventory = {
-  "armaf-odyssey-mandarin-sky": 2,
+  "armaf-odyssey-mandarin-sky": 4, // 2 que había + 2 del pedido 9
   "maison-alhambra-salvo-elixir": 2,
-  "hawas-kobra": 1,
+  "hawas-kobra": 2, // 1 que había + 1 del pedido 9
   "9am-dive": 1,
   // Pedido mayorista del 08/12/2026 (1 unidad de cada uno)
   "yara": 1,
@@ -11,9 +11,35 @@ const physicalInventory = {
   "bharara-king": 1,
   "maison-alhambra-la-vivacite-intensa": 1,
   "yeah": 1,
-  "hawas-for-him": 1
+  "hawas-for-him": 1,
+  // Pedido 9 de Cocoo Chic (24/11/2026), llegó el 18/12/2026
+  "lattafa-honor-and-glory": 1,
+  "maison-alhambra-salvo-edp": 1,
+  "afnan-9pm-rebel": 1,
+  "hawas-verde": 1,
+  "hawas-tropical": 1,
+  "rasasi-hawas-malibu": 1,
+  "hawas-ice": 1,
+  "lattafa-jasoor": 2,
+  "armaf-odyssey-aqua": 1,
+  "lattafa-khamrah": 1,
+  "9pm-night-out": 1,
+  "rasasi-hawas-atlantis": 1,
+  "armaf-mandarin-elixir": 1,
+  "nitro-red-intensely": 1,
+  "dynasty": 1,
+  "lattafa-vintage-radio": 1,
+  "club-de-nuit-iconic": 1,
+  "tropical": 1,
+  "french-avenue-vulcan-feu": 1,
+  "musamam-black-intense": 1,
+  "club-de-nuit-precieux": 1,
+  "arabiyat-prestige-noir-absolu": 1,
+  "arabiyat-prestige-revolt-uncaged": 1
 };
-// Actualizado el 16/12/2026: Yara Candy, Hawas Tropical y Aquatica vendidos: pasan a "Por encargo" (A pedido). Antes (08/12/2026): stock que queda de la 1ª compra + pedido mayorista del 08/12. El pedido 9 figura como "Próximo ingreso".
+// Perfumes del pedido 9: disponibles a precio común, sin la promo de Navidad (ver navidad.js).
+const aurahNoChristmasPromo = new Set(["lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
+// Actualizado el 18/12/2026: llegó el pedido 9 (pasa de "Próximo ingreso" a "Disponible"). 16/12/2026: Yara Candy, Hawas Tropical y Aquatica vendidos: pasan a "Por encargo" (A pedido). Antes (08/12/2026): stock que queda de la 1ª compra + pedido mayorista del 08/12. El pedido 9 figura como "Próximo ingreso".
 for (const product of catalog) {
   if (!Object.hasOwn(physicalInventory, product.id)) continue;
   const quantity = physicalInventory[product.id];
