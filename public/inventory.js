@@ -1,7 +1,7 @@
 const physicalInventory = {
-  "armaf-odyssey-mandarin-sky": 2, // 18/12: se vendieron los 2 en promo; quedan los 2 del pedido 9
+  "armaf-odyssey-mandarin-sky": 1, // 18/12 17 h: stock actual del pedido 9
   "maison-alhambra-salvo-elixir": 2,
-  "hawas-kobra": 1, // 18/12: se vendió el que estaba en promo; queda el del pedido 9
+  "hawas-kobra": 1, // 18/12 17 h: stock actual del pedido 9
   "9am-dive": 1,
   // Pedido mayorista del 08/12/2026 (1 unidad de cada uno)
   "yara": 1,
@@ -12,15 +12,15 @@ const physicalInventory = {
   "maison-alhambra-la-vivacite-intensa": 1,
   "yeah": 1,
   "hawas-for-him": 1,
-  // Pedido 9 de Cocoo Chic (24/11/2026), llegó el 18/12/2026
+  // Pedido 9 de Cocoo Chic (24/11/2026), llegó el 18/12/2026. Cantidades según el detalle de stock del 18/12 17 h
   "lattafa-honor-and-glory": 1,
   "maison-alhambra-salvo-edp": 1,
   "afnan-9pm-rebel": 1,
   "hawas-verde": 1,
   "hawas-tropical": 1,
-  "rasasi-hawas-malibu": 1,
-  "hawas-ice": 1,
-  "lattafa-jasoor": 2,
+  "rasasi-hawas-malibu": 2,
+  "hawas-ice": 2,
+  "lattafa-jasoor": 1,
   "armaf-odyssey-aqua": 1,
   "lattafa-khamrah": 1,
   "9pm-night-out": 1,
@@ -36,10 +36,14 @@ const physicalInventory = {
   "club-de-nuit-precieux": 1,
   "arabiyat-prestige-noir-absolu": 1,
   "arabiyat-prestige-revolt-uncaged": 1,
-  "armaf-match-point": 1 // llegó el 18/12/2026, comprado aparte a $42.000
+  "armaf-match-point": 1, // costo $42.000
+  "momento": 1,
+  "khamrah-waha": 1,
+  "armaf-odyssey-go-mango": 1,
+  "opulent-dubai": 1
 };
 // Perfumes del pedido 9: disponibles a precio común, sin la promo de Navidad (ver navidad.js).
-const aurahNoChristmasPromo = new Set(["armaf-match-point","armaf-odyssey-mandarin-sky","hawas-kobra","lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
+const aurahNoChristmasPromo = new Set(["momento","khamrah-waha","armaf-odyssey-go-mango","opulent-dubai","armaf-match-point","armaf-odyssey-mandarin-sky","hawas-kobra","lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
 // Actualizado el 18/12/2026: llegó el pedido 9 (pasa de "Próximo ingreso" a "Disponible"). 16/12/2026: Yara Candy, Hawas Tropical y Aquatica vendidos: pasan a "Por encargo" (A pedido). Antes (08/12/2026): stock que queda de la 1ª compra + pedido mayorista del 08/12. El pedido 9 figura como "Próximo ingreso".
 for (const product of catalog) {
   if (!Object.hasOwn(physicalInventory, product.id)) continue;
