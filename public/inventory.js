@@ -34,9 +34,9 @@ const physicalInventory = {
   "arabiyat-prestige-revolt-uncaged": 1,
   "armaf-match-point": 1, // costo $42.000
   "momento": 1,
-  "khamrah-waha": 1,
-  "opulent-dubai": 1
+  "khamrah-waha": 1
 };
+// 19/12: Opulent Dubai se lo quedó Nahuel a precio de costo: pasa a "Por encargo".
 // 19/12: Shuhrah Pour Homme a $75.000 por encargo. La unidad abierta queda como probador (no se vende).
 // Perfumes del pedido 9: disponibles a precio común, sin la promo de Navidad (ver navidad.js).
 const aurahNoChristmasPromo = new Set(["rasasi-shuhrah-pour-homme","momento","khamrah-waha","armaf-odyssey-go-mango","opulent-dubai","armaf-match-point","armaf-odyssey-mandarin-sky","hawas-kobra","lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
