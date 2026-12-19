@@ -35,10 +35,11 @@ const physicalInventory = {
   "armaf-match-point": 1, // costo $42.000
   "momento": 1,
   "khamrah-waha": 1,
-  "opulent-dubai": 1
+  "opulent-dubai": 1,
+  "rasasi-shuhrah-pour-homme": 1 // 19/12: ingresa 1 unidad con frasco abierto, promo $75.000 (precio normal $90.000)
 };
 // Perfumes del pedido 9: disponibles a precio común, sin la promo de Navidad (ver navidad.js).
-const aurahNoChristmasPromo = new Set(["momento","khamrah-waha","armaf-odyssey-go-mango","opulent-dubai","armaf-match-point","armaf-odyssey-mandarin-sky","hawas-kobra","lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
+const aurahNoChristmasPromo = new Set(["rasasi-shuhrah-pour-homme","momento","khamrah-waha","armaf-odyssey-go-mango","opulent-dubai","armaf-match-point","armaf-odyssey-mandarin-sky","hawas-kobra","lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
 // 18/12/2026 (noche): vendidos Bharara King, 9PM Night Out, Odyssey Mandarin Sky, Odyssey Go Mango y Mayar: pasan a "Por encargo" (A pedido). Salvo Elixir, Hawas Malibu y Hawas Ice: quedan 1 unidad de cada uno.
 // Actualizado el 18/12/2026: llegó el pedido 9 (pasa de "Próximo ingreso" a "Disponible"). 16/12/2026: Yara Candy, Hawas Tropical y Aquatica vendidos: pasan a "Por encargo" (A pedido). Antes (08/12/2026): stock que queda de la 1ª compra + pedido mayorista del 08/12. El pedido 9 figura como "Próximo ingreso".
 for (const product of catalog) {
