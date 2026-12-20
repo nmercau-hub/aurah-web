@@ -11,12 +11,10 @@ const physicalInventory = {
   "hawas-for-him": 1,
   // Pedido 9 de Cocoo Chic (24/11/2026), llegó el 18/12/2026. Cantidades según el detalle de stock del 18/12 17 h
   "lattafa-honor-and-glory": 1,
-  "maison-alhambra-salvo-edp": 1,
   "afnan-9pm-rebel": 1,
   "hawas-verde": 1,
   "hawas-tropical": 1,
   "rasasi-hawas-malibu": 1, // 18/12 noche: se vendió 1
-  "hawas-ice": 1, // 18/12 noche: se vendió 1
   "lattafa-jasoor": 1,
   "armaf-odyssey-aqua": 1,
   "lattafa-khamrah": 1,
@@ -36,6 +34,7 @@ const physicalInventory = {
   "momento": 1,
   "khamrah-waha": 1
 };
+// 19/12 noche: vendidos Salvo EDP y Hawas Ice: pasan a "Por encargo".
 // 19/12: Opulent Dubai se lo quedó Nahuel a precio de costo: pasa a "Por encargo".
 // 19/12: Shuhrah Pour Homme a $75.000 por encargo. La unidad abierta queda como probador (no se vende).
 // Perfumes del pedido 9: disponibles a precio común, sin la promo de Navidad (ver navidad.js).
