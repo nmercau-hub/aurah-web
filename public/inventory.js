@@ -16,7 +16,6 @@ const physicalInventory = {
   "hawas-tropical": 1,
   "rasasi-hawas-malibu": 1, // 18/12 noche: se vendió 1
   "lattafa-jasoor": 1,
-  "armaf-odyssey-aqua": 1,
   "lattafa-khamrah": 1,
   "rasasi-hawas-atlantis": 1,
   "armaf-mandarin-elixir": 1,
@@ -34,6 +33,7 @@ const physicalInventory = {
   "momento": 1,
   "khamrah-waha": 1
 };
+// 19/12 noche: Odyssey Aqua no está en stock: pasa a "Por encargo".
 // 19/12 noche: vendidos Salvo EDP y Hawas Ice: pasan a "Por encargo".
 // 19/12: Opulent Dubai se lo quedó Nahuel a precio de costo: pasa a "Por encargo".
 // 19/12: Shuhrah Pour Homme a $75.000 por encargo. La unidad abierta queda como probador (no se vende).
