@@ -1,8 +1,8 @@
-// Promo Navidad AURAH: desde el 21/12 10% OFF en toda la página, hasta el 23/12/2026 inclusive (hora Argentina).
+// Promo Navidad AURAH: desde el 21/12 10% OFF en toda la página, hasta el 24/12/2026 inclusive (hora Argentina).
 // Se activa y se desactiva sola por fecha. Para cambiar el descuento, editar `discount`.
 const aurahChristmasPromo = (() => {
   const start = Date.parse('2026-12-16T00:00:00-03:00');
-  const end = Date.parse('2026-12-24T00:00:00-03:00');
+  const end = Date.parse('2026-12-25T00:00:00-03:00');
   // 21/12/2026: 10% OFF en toda la página (todos los perfumes con precio, en stock y por encargo).
   const discount = 0.10;
   const label = 'Navidad −10%';
@@ -27,7 +27,7 @@ const aurahChristmasPromo = (() => {
       const bar = document.createElement('a');
       bar.id = 'aurahXmasBar';
       bar.href = '/explorar/#coleccion';
-      bar.textContent = 'Navidad AURAH · 10% OFF en toda la página · Hasta el 23/12';
+      bar.textContent = 'Navidad AURAH · 10% OFF en toda la página · Hasta el 24/12 inclusive';
       bar.style.cssText = 'display:block;padding:10px 16px;background:#d5bd90;color:#121310;text-align:center;font:600 .9rem/1.35 Arial,sans-serif;text-decoration:none;letter-spacing:.02em;position:relative;z-index:50';
       document.body.prepend(bar);
     };
