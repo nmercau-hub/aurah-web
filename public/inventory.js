@@ -1,7 +1,6 @@
 const physicalInventory = {
   "maison-alhambra-salvo-elixir": 1, // 18/12 noche: se vendió 1
   "hawas-kobra": 1, // 18/12 17 h: stock actual del pedido 9
-  "9am-dive": 1,
   // Pedido mayorista del 08/12/2026 (1 unidad de cada uno)
   "yara": 1,
   "lattafa-fakhar-rose": 1,
@@ -29,6 +28,7 @@ const physicalInventory = {
   "armaf-match-point": 1, // costo $42.000
   "khamrah-waha": 1
 };
+// 20/12: 9AM Dive entregado como premio del sorteo de Navidad: pasa a "Por encargo".
 // 20/12: vendidos CDN Iconic, Momento, Khamrah, Yeah!, Hawas for Him: pasan a "Por encargo".
 // 19/12 noche: Odyssey Aqua no está en stock: pasa a "Por encargo".
 // 19/12 noche: vendidos Salvo EDP y Hawas Ice: pasan a "Por encargo".
