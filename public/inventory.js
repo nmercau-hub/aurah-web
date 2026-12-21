@@ -12,13 +12,13 @@ const physicalInventory = {
   "hawas-verde": 1,
   "hawas-tropical": 1,
   "rasasi-hawas-malibu": 1, // 18/12 noche: se vendió 1
-  "lattafa-jasoor": 1,
   "rasasi-hawas-atlantis": 1,
   "armaf-mandarin-elixir": 1,
   "nitro-red-intensely": 1,
   "dynasty": 1,
   "lattafa-vintage-radio": 1,
   "tropical": 1,
+  "hawas-ice": 2, // 21/12: quedan los 2 del pedido de Cocoo Chic
   "bharara-king": 2, // 21/12: 2 en stock (Fraganti + Mercado Libre); precio $120.000
   "rayhaan-jungle-vibe": 1, // 19/12: ingresa 1 unidad, costo $46.000
   "french-avenue-vulcan-feu": 1,
@@ -29,6 +29,7 @@ const physicalInventory = {
   "armaf-match-point": 1, // costo $42.000
   "khamrah-waha": 1
 };
+// 21/12: Jasoor sin stock (la única unidad la tiene Iñaki): pasa a "Por encargo".
 // 20/12: 9AM Dive entregado como premio del sorteo de Navidad: pasa a "Por encargo".
 // 20/12: vendidos CDN Iconic, Momento, Khamrah, Yeah!, Hawas for Him: pasan a "Por encargo".
 // 19/12 noche: Odyssey Aqua no está en stock: pasa a "Por encargo".
