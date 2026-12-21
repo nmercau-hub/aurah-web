@@ -7,8 +7,6 @@ const physicalInventory = {
   "lattafa-fakhar-rose": 1,
   "armaf-club-de-nuit-woman": 1,
   "maison-alhambra-la-vivacite-intensa": 1,
-  "yeah": 1,
-  "hawas-for-him": 1,
   // Pedido 9 de Cocoo Chic (24/11/2026), llegó el 18/12/2026. Cantidades según el detalle de stock del 18/12 17 h
   "lattafa-honor-and-glory": 1,
   "afnan-9pm-rebel": 1,
@@ -16,13 +14,11 @@ const physicalInventory = {
   "hawas-tropical": 1,
   "rasasi-hawas-malibu": 1, // 18/12 noche: se vendió 1
   "lattafa-jasoor": 1,
-  "lattafa-khamrah": 1,
   "rasasi-hawas-atlantis": 1,
   "armaf-mandarin-elixir": 1,
   "nitro-red-intensely": 1,
   "dynasty": 1,
   "lattafa-vintage-radio": 1,
-  "club-de-nuit-iconic": 1,
   "tropical": 1,
   "rayhaan-jungle-vibe": 1, // 19/12: ingresa 1 unidad, costo $46.000
   "french-avenue-vulcan-feu": 1,
@@ -31,9 +27,9 @@ const physicalInventory = {
   "arabiyat-prestige-noir-absolu": 1,
   "arabiyat-prestige-revolt-uncaged": 1,
   "armaf-match-point": 1, // costo $42.000
-  "momento": 1,
   "khamrah-waha": 1
 };
+// 20/12: vendidos CDN Iconic, Momento, Khamrah, Yeah!, Hawas for Him: pasan a "Por encargo".
 // 19/12 noche: Odyssey Aqua no está en stock: pasa a "Por encargo".
 // 19/12 noche: vendidos Salvo EDP y Hawas Ice: pasan a "Por encargo".
 // 19/12: Opulent Dubai se lo quedó Nahuel a precio de costo: pasa a "Por encargo".
