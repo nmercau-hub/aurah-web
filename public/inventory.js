@@ -19,6 +19,7 @@ const physicalInventory = {
   "dynasty": 1,
   "lattafa-vintage-radio": 1,
   "tropical": 1,
+  "bharara-king": 1, // 21/12: vuelve al stock (el comprador del 18/12 no lo quiso); precio $120.000
   "rayhaan-jungle-vibe": 1, // 19/12: ingresa 1 unidad, costo $46.000
   "french-avenue-vulcan-feu": 1,
   "musamam-black-intense": 1,
@@ -35,7 +36,7 @@ const physicalInventory = {
 // 19/12: Opulent Dubai se lo quedó Nahuel a precio de costo: pasa a "Por encargo".
 // 19/12: Shuhrah Pour Homme a $75.000 por encargo. La unidad abierta queda como probador (no se vende).
 // Perfumes del pedido 9: disponibles a precio común, sin la promo de Navidad (ver navidad.js).
-const aurahNoChristmasPromo = new Set(["rayhaan-jungle-vibe","rasasi-shuhrah-pour-homme","momento","khamrah-waha","armaf-odyssey-go-mango","opulent-dubai","armaf-match-point","armaf-odyssey-mandarin-sky","hawas-kobra","lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
+const aurahNoChristmasPromo = new Set(["bharara-king","rayhaan-jungle-vibe","rasasi-shuhrah-pour-homme","momento","khamrah-waha","armaf-odyssey-go-mango","opulent-dubai","armaf-match-point","armaf-odyssey-mandarin-sky","hawas-kobra","lattafa-honor-and-glory","maison-alhambra-salvo-edp","afnan-9pm-rebel","hawas-verde","hawas-tropical","rasasi-hawas-malibu","hawas-ice","lattafa-jasoor","armaf-odyssey-aqua","lattafa-khamrah","9pm-night-out","rasasi-hawas-atlantis","armaf-mandarin-elixir","nitro-red-intensely","dynasty","lattafa-vintage-radio","club-de-nuit-iconic","tropical","french-avenue-vulcan-feu","musamam-black-intense","club-de-nuit-precieux","arabiyat-prestige-noir-absolu","arabiyat-prestige-revolt-uncaged"]);
 // 18/12/2026 (noche): vendidos Bharara King, 9PM Night Out, Odyssey Mandarin Sky, Odyssey Go Mango y Mayar: pasan a "Por encargo" (A pedido). Salvo Elixir, Hawas Malibu y Hawas Ice: quedan 1 unidad de cada uno.
 // Actualizado el 18/12/2026: llegó el pedido 9 (pasa de "Próximo ingreso" a "Disponible"). 16/12/2026: Yara Candy, Hawas Tropical y Aquatica vendidos: pasan a "Por encargo" (A pedido). Antes (08/12/2026): stock que queda de la 1ª compra + pedido mayorista del 08/12. El pedido 9 figura como "Próximo ingreso".
 for (const product of catalog) {
