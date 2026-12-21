@@ -19,7 +19,7 @@ const physicalInventory = {
   "dynasty": 1,
   "lattafa-vintage-radio": 1,
   "tropical": 1,
-  "bharara-king": 1, // 21/12: vuelve al stock (el comprador del 18/12 no lo quiso); precio $120.000
+  "bharara-king": 2, // 21/12: 2 en stock (Fraganti + Mercado Libre); precio $120.000
   "rayhaan-jungle-vibe": 1, // 19/12: ingresa 1 unidad, costo $46.000
   "french-avenue-vulcan-feu": 1,
   "musamam-black-intense": 1,
